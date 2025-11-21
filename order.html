@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BrownieBox & Co — Order</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --warm-brown: #A67B5B;
+      --dark-brown: #5C3A21;
+      --cream: #FFF5E1;
+      --blush: #F7C6C7;
+      --mint: #A8E6CF;
+      --muted: #9E8F84;
+      --max-width: 800px;
+    }
+    body{margin:0; font-family:'Poppins',sans-serif; background:var(--cream); color:var(--dark-brown);}
+    .container{max-width:var(--max-width); margin:0 auto; padding:28px;}
+    h1,h2{margin:8px 0;}
+    a.btn{background:var(--warm-brown); color:var(--cream); padding:10px 14px; border-radius:10px; text-decoration:none;}
+    form{display:flex; flex-direction:column; gap:12px; margin-top:16px;}
+    label{font-weight:600;}
+    select, input[type=text]{padding:8px; border-radius:6px; border:1px solid var(--muted);}
+    .checkbox-group{display:flex; flex-wrap:wrap; gap:10px;}
+    .checkbox-group label{font-weight:400;}
+    footer{margin-top:32px; text-align:center; color:var(--muted); font-size:13px;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>BrownieBox & Co — Place Your Order</h1>
+      <a class="btn" href="menu.html">Back to Menu</a>
+    </header>
+
+    <section>
+      <h2>Order Form</h2>
+      <form id="orderForm">
+        <label for="product">Choose product</label>
+        <select id="product" required>
+          <optgroup label="Brownies">
+            <option>Regular Chocolate Brownie</option>
+            <option>Seasonal Brownies</option>
+            <option>Custom Whole Brownie Tray</option>
+            <option>Espresso Brownie</option>
+            <option>Brookie</option>
+          </optgroup>
+          <optgroup label="Cookies">
+            <option>Regular Chocolate Chip Cookie</option>
+            <option>Seasonal Cookies</option>
+            <option>Custom Whole Cookie Tray</option>
+            <option>Cookie Monster Cookie</option>
+            <option>Confetti Cookie</option>
+            <option>Triple Chocolate Chip Cookie</option>
+          </optgroup>
+        </select>
+
+        <label for="quantity">Quantity</label>
+        <select id="quantity" required>
+          <option>2 Petit</option>
+          <option>4 Mini</option>
+          <option>6 Cozy</option>
+          <option>12 Grande</option>
+          <option>24 Gather</option>
+        </select>
+
+        <label>Add-ins (optional, extra cost)</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" value="Peppermint Crisp Chocolate (+R5)"> Peppermint Crisp Chocolate (+R5)</label>
+          <label><input type="checkbox" value="Reeses

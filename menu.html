@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BrownieBox & Co — Menu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --warm-brown: #A67B5B;
+      --dark-brown: #5C3A21;
+      --cream: #FFF5E1;
+      --blush: #F7C6C7;
+      --mint: #A8E6CF;
+      --muted: #9E8F84;
+      --max-width: 1100px;
+    }
+    body{margin:0; font-family:'Poppins',sans-serif; background:var(--cream); color:var(--dark-brown);}
+    .container{max-width:var(--max-width); margin:0 auto; padding:28px;}
+    h1,h2,h3{margin:8px 0;}
+    nav{display:flex; gap:12px; margin-bottom:24px;}
+    a.btn{background:var(--warm-brown); color:var(--cream); padding:10px 14px; border-radius:10px; text-decoration:none;}
+    .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px;}
+    .card{background:white; border-radius:12px; padding:14px; box-shadow:0 6px 20px rgba(92,58,33,0.06);}
+    .card img{width:100%; height:140px; object-fit:cover; border-radius:10px;}
+    footer{margin-top:32px; text-align:center; color:var(--muted); font-size:13px;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>BrownieBox & Co — Menu</h1>
+      <nav>
+        <a class="btn" href="index.html">Home</a>
+        <a class="btn" href="order.html">Order Here</a>
+      </nav>
+    </header>
+
+    <section>
+      <h2>Brownies</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1605475122250-2c8c8c614b94?auto=format&fit=crop&w=800&q=60" alt="Regular Chocolate Brownie">
+          <h3>Regular Chocolate Brownie</h3>
+          <p>Rich, fudgy, classic chocolate delight.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1604917877938-1b0cd2f16e7d?auto=format&fit=crop&w=800&q=60" alt="Seasonal Brownie">
+          <h3>Seasonal Brownies</h3>
+          <p>Limited edition flavours inspired by the season.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?auto=format&fit=crop&w=800&q=60" alt="Custom Whole Brownie Tray">
+          <h3>Custom Whole Brownie Tray</h3>
+          <p>Choose flavours, add-ins, and chocolate letters.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1603808033192-7f8930b34fef?auto=format&fit=crop&w=800&q=60" alt="Espresso Brownie">
+          <h3>Espresso Brownie</h3>
+          <p>Dark brownie with a bold espresso kick.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1606756798034-87f3b2c7d2ef?auto=format&fit=crop&w=800&q=60" alt="Brookie">
+          <h3>Brookie</h3>
+          <p>Half brownie, half cookie — double indulgence.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Cookies</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="https://images.u

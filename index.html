@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BrownieBox & Co — Cozy bakes, boxed with love</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --warm-brown:#A67B5B;
+      --dark-brown:#5C3A21;
+      --cream:#FFF5E1;
+      --blush:#F7C6C7;
+      --mint:#A8E6CF;
+      --muted:#9E8F84;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; font-family:'Poppins',sans-serif; background:linear-gradient(180deg,var(--cream),#fff); color:var(--dark-brown); line-height:1.45;}
+    a{text-decoration:none; color:inherit;}
+    .container{max-width:var(--max-width); margin:0 auto; padding:28px;}
+    header{display:flex; justify-content:space-between; align-items:center;}
+    .logo{display:flex; align-items:center; gap:12px;}
+    .logo-mark{width:50px;height:50px;border-radius:10px;background:linear-gradient(180deg,var(--warm-brown),var(--dark-brown));color:var(--cream);display:flex;justify-content:center;align-items:center;font-weight:700;font-size:20px;}
+    nav a{margin-left:12px; padding:10px 14px; background:var(--warm-brown); color:var(--cream); border-radius:10px; font-weight:600;}
+    .hero{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; margin-top:32px; gap:20px;}
+    .hero-left{flex:1; min-width:260px;}
+    .hero-left h1{font-family:'Sacramento',cursive; font-size:40px; margin-bottom:10px;}
+    .hero-left p{color:var(--muted); margin-bottom:12px;}
+    .hero-left a.btn{display:inline-block; margin-top:10px;}
+    .hero-right img{width:100%; max-width:400px; border-radius:12px; box-shadow:0 12px 30px rgba(92,58,33,0.08);}
+    .about{margin-top:32px; background:#fff; padding:24px; border-radius:16px; box-shadow:0 6px 20px rgba(92,58,33,0.06);}
+    footer{margin-top:40px; text-align:center; color:var(--muted); font-size:13px;}
+    footer a{color:var(--warm-brown);}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="logo-mark">BB</div>
+        <div>
+          <div style="font-weight:700;">BrownieBox & Co</div>
+          <div style="font-size:12px;color:var(--muted);">Sweet moments, delivered</div>
+        </div>
+      </div>
+      <nav>
+        <a href="menu.html">See Menu</a>
+        <a href="order.html">Order Here</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Cozy bakes, boxed with love</h1>
+        <p>Home-baked brownies and cookies — customisable, seasonal, and perfect for celebrations. Hand delivery within Ruimsig Country Estate. Uber courier within 10km.</p>
+        <a href="menu.html" class="btn">See Menu</a>
+        <a href="order.html" class="btn">Order Here</a>
+      </div>
+      <div class="hero-right">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=60" alt="Assorted brownies and cookies">
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>About BrownieBox & Co</h2>
+      <p>At BrownieBox & Co, we create cozy, hand-baked brownies and cookies that are perfect for every celebration. All items are customisable with a wide variety of add-ins. Order in advance and we’ll deliver right to your door!</p>
+    </section>
+
+    <footer>
+      <div>Contact us: <a href="mailto:browniebox.co2025@gmail.com">browniebox.co2025@gmail.com</a> | WhatsApp: <a href="https://wa.me/27316160735">+27 73 161 0735</a> | Instagram: <a href="https://www.instagram.com/_browniebox.co/" target="_blank">@_browniebox.co</a></div>
+      <div>© <span id="year"></span> BrownieBox & Co — All rights reserved</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
